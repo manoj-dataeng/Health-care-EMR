@@ -381,6 +381,10 @@
 												"DbName": {
 													"value": "@item().database",
 													"type": "Expression"
+												},
+												"tablename": {
+													"value": "@split(item().tablename,'.')[1]",
+													"type": "Expression"
 												}
 											}
 										}
