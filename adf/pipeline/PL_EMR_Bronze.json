@@ -157,6 +157,7 @@
 								],
 								"storeSettings": {
 									"type": "AzureBlobFSReadSettings",
+									"recursive": true,
 									"enablePartitionDiscovery": false
 								},
 								"formatSettings": {
@@ -275,7 +276,7 @@
 							"userProperties": [],
 							"typeProperties": {
 								"expression": {
-									"value": "@equals(item().loadtype,true)",
+									"value": "@equals(item().loadtype,'full')",
 									"type": "Expression"
 								},
 								"ifTrueActivities": [
