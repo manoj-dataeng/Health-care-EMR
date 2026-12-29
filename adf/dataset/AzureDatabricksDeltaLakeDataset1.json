@@ -1,0 +1,37 @@
+{
+	"name": "AzureDatabricksDeltaLakeDataset1",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "AzureDatabricksDeltaLake1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureDatabricksDeltaLakeDataset",
+		"typeProperties": {
+			"database": "audit",
+			"table": "load_logs"
+		},
+		"schema": [
+			{
+				"name": "data_source",
+				"type": "string"
+			},
+			{
+				"name": "tablename",
+				"type": "string"
+			},
+			{
+				"name": "numberofrowscopied",
+				"type": "integer"
+			},
+			{
+				"name": "watermarkcolumnname",
+				"type": "string"
+			},
+			{
+				"name": "loaddate",
+				"type": "timestamp"
+			}
+		]
+	}
+}
