@@ -386,6 +386,40 @@
 												}
 											}
 										]
+									},
+									{
+										"name": "Update_LoadLogs",
+										"type": "Lookup",
+										"dependsOn": [
+											{
+												"activity": "Copy data1_copy2",
+												"dependencyConditions": [
+													"Succeeded"
+												]
+											}
+										],
+										"policy": {
+											"timeout": "0.12:00:00",
+											"retry": 0,
+											"retryIntervalInSeconds": 30,
+											"secureOutput": false,
+											"secureInput": false
+										},
+										"userProperties": [],
+										"typeProperties": {
+											"source": {
+												"type": "AzureDatabricksDeltaLakeSource",
+												"query": {
+													"value": "@concat('insert into audit.load_logs(data_source,tablename,numberofrowscopied,watermarkcolumnname,loaddate) values (''',item().datasource,''', ''',item().tablename,''',''',activity('Copy data1_copy2').output.rowscopied,''',''',item().watermark,''',''',utcNow(),''')')",
+													"type": "Expression"
+												}
+											},
+											"dataset": {
+												"referenceName": "Load_delta_table",
+												"type": "DatasetReference"
+											},
+											"firstRowOnly": false
+										}
 									}
 								],
 								"ifTrueActivities": [
