@@ -504,7 +504,7 @@
 				}
 			},
 			{
-				"name": "Notebook1",
+				"name": "Claims DB",
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
@@ -521,10 +521,17 @@
 					"secureOutput": false,
 					"secureInput": false
 				},
-				"userProperties": []
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Workspace/Users/manojkumarpadhi001@outlook.com/EMR project1/Claims.py"
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureDatabricks1",
+					"type": "LinkedServiceReference"
+				}
 			},
 			{
-				"name": "Notebook2",
+				"name": "CPT codes DB",
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
@@ -541,10 +548,17 @@
 					"secureOutput": false,
 					"secureInput": false
 				},
-				"userProperties": []
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Workspace/Users/manojkumarpadhi001@outlook.com/EMR project1/CPT codes.py"
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureDatabricks1",
+					"type": "LinkedServiceReference"
+				}
 			},
 			{
-				"name": "Notebook3",
+				"name": "NPI API extract DB",
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
@@ -561,10 +575,17 @@
 					"secureOutput": false,
 					"secureInput": false
 				},
-				"userProperties": []
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Workspace/Users/manojkumarpadhi001@outlook.com/EMR project1/NPI API extract.ipynb"
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureDatabricks1",
+					"type": "LinkedServiceReference"
+				}
 			},
 			{
-				"name": "Notebook4",
+				"name": "ICD Code API extract DB",
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
@@ -581,7 +602,14 @@
 					"secureOutput": false,
 					"secureInput": false
 				},
-				"userProperties": []
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Workspace/Users/manojkumarpadhi001@outlook.com/EMR project1/ICD Code API extract.ipynb"
+				},
+				"linkedServiceName": {
+					"referenceName": "AzureDatabricks1",
+					"type": "LinkedServiceReference"
+				}
 			}
 		],
 		"annotations": []
